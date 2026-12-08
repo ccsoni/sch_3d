@@ -1,0 +1,38 @@
+model_name data
+#input_prefix ic/free_stream_periodic_N128_ic
+input_prefix hoge
+
+# options to prepare an initial condition (default: setup)
+# setup : make initial condition at the beginning of the run
+# read : read initial condition from the storage
+ic_mode setup
+
+# number of mesh grids
+#nmesh_3d 128 128 128
+nmesh_3d 256 256 256
+
+# list of output epochs (the list length should be equal to num_output)
+# list of redshifts for cosmological simulations
+# list of time for non-cosmological simulations
+output_timing_list 0.05 0.10 0.15 0.20 0.25 0.30 0.35 0.40 0.45 0.50 0.55 0.60 0.65 0.70 0.75 0.80 0.85 0.90 0.95 1.00 1.05 1.10 1.15 1.20 1.25 1.30 1.35 1.40 1.45 1.50 1.55 1.60 1.65 1.70 1.75 1.80 1.85 1.90 1.95 2.00 2.05 2.10 2.15 2.20 2.25 2.30 2.35 2.40 2.45 2.50 2.55 2.60 2.65 2.70 2.75 2.80 2.85 2.90 2.95 3.00 3.05 3.10 3.15 3.20
+
+# step interval to output the dump files (default: 1000)
+dmp_interval 1000
+
+# parameter for time integration : dt/(dx)^2
+step_ratio 1.0
+
+# order of the time integration (2 or 4)
+time_order 4
+
+# extent of Husimi integral in units of Gaussian width
+husimi_sigma_cut 4.0
+
+# step interval to output the mass and energies to the diagnostic file (default: 100)
+energy_interval 100
+
+# Dirac constant
+hbar 5.0e-3
+
+# ratio of Husimi / velocity resolution to the mesh spacings
+n_res 6.0
